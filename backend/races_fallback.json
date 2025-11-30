@@ -1,0 +1,23 @@
+[
+  {
+    "round": 22,
+    "raceName": "Sao Paulo Grand Prix",
+    "circuitId": "interlagos",
+    "country": "Brazil",
+    "type": "sprint"
+  },
+  {
+    "round": 23,
+    "raceName": "Las Vegas Grand Prix",
+    "circuitId": "vegas",
+    "country": "USA",
+    "type": "grand_prix"
+  },
+  {
+    "round": 24,
+    "raceName": "Abu Dhabi Grand Prix",
+    "circuitId": "yas_marina",
+    "country": "UAE",
+    "type": "grand_prix"
+  }
+]

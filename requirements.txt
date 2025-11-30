@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+pandas
+numpy
+plotly
+streamlit
+groq
+python-dotenv
+tenacity
+requests

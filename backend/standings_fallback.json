@@ -1,0 +1,46 @@
+[
+  {
+    "position": 1,
+    "points": 410,
+    "wins": 14,
+    "driverId": "max_verstappen",
+    "code": "VER",
+    "givenName": "Max",
+    "familyName": "Verstappen",
+    "constructor": "Red Bull",
+    "nationality": "Dutch"
+  },
+  {
+    "position": 2,
+    "points": 320,
+    "wins": 4,
+    "driverId": "lando_norris",
+    "code": "NOR",
+    "givenName": "Lando",
+    "familyName": "Norris",
+    "constructor": "McLaren",
+    "nationality": "British"
+  },
+  {
+    "position": 3,
+    "points": 305,
+    "wins": 3,
+    "driverId": "charles_leclerc",
+    "code": "LEC",
+    "givenName": "Charles",
+    "familyName": "Leclerc",
+    "constructor": "Ferrari",
+    "nationality": "Monegasque"
+  },
+  {
+    "position": 4,
+    "points": 280,
+    "wins": 2,
+    "driverId": "oscar_piastri",
+    "code": "PIA",
+    "givenName": "Oscar",
+    "familyName": "Piastri",
+    "constructor": "McLaren",
+    "nationality": "Australian"
+  }
+]
